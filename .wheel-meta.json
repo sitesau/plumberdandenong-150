@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1186,
+  "structure": "umbrella",
+  "slug": "plumberdandenong-150",
+  "project": "plumbing-services-dandenong-bab8c81f057a42d9e8fdb4629553cd0065c",
+  "parent_t1_ref": "plumberdandenong-001",
+  "node_role": "buffer",
+  "money_target": "plumberdandenong.au",
+  "primary_kw": "plumbing services dandenong",
+  "intended_url": "https://sites-e470-2.web.app/plumbing-services-dandenong-bab8c81f057a42d9e8fdb4629553cd0065c/",
+  "tier": "T2",
+  "writeback_nonce": "41c47f282775f688",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/plumbing-services-dandenong/",
+      "anchor": "this plumbing services dandenong guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
